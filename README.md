@@ -10,6 +10,16 @@ Photon Exposure Engine is a light meter and exposure calculator for Android 6.0 
 
 Save each reading with a note in the exposure log on your phone so you can look up the settings when reviewing your photos.
 
+## Camera light meter
+
+Tap **Measure with camera** to see a live exposure reading through your Android phone’s camera. The viewfinder shows what you’re metering, and the readout displays the exposure value at ISO 100 (EV₁₀₀) alongside ISO, aperture, and shutter speed.
+
+Choose **Frame** to meter the whole view, **Center** for the middle of the frame, **Spot** for a small detail, or **Area** to draw a box over your subject. **Meter a photo** holds a reading from a still image. **Use in calculator** transfers the measured exposure value and settings to the calculator.
+
+<a href="screenshots/camera-light-meter.png"><img src="screenshots/camera-light-meter.png" width="360" alt="Android camera light meter with a gold metering box in the live viewfinder, an EV reading, camera settings, and a brightness histogram"></a>
+
+*The gold box marks the selected metering area in this live reading from the Android Emulator’s sample scene.*
+
 ## Screenshots
 
 | Digital exposure calculator | Film exposure | Exposure log |
